@@ -41,11 +41,12 @@ Options:
 | Result Fail | Show "Can not find file ID"  |
 | Example | <code>gdrive.bash --list all root</code><br><code>1ZhNqnaXBzjfmdFn0ps1r7S4pGCiNyMhg bin</code><br><code>1Rp0P9DNtx-mcJNLIUPp-7j4pwX3LKaOX .profile</code><br><code>1nkocDkP5m90VgV-GqZHFexaL3tCLsgYn butgg.log</code><br><code>1WaJR_5sT9GmE6lPm9IM-VX09J8UmmGGb 29_11_2019</code><br><br> <code>gdrive.bash --list file 1ZhNqnaXBzjfmdFn0ps1r7S4pGCiNyMhg</code><br><code>1rJTjylcfEBuuDvEqHt9glNbiOIpOwlnL gdrive.bash</code><br><code>1-0lwBfk8_iARImZdyUuua_ZpsUCqaBJu cron_backup.bash</code><br><code>1gmcXAlBZhrg6YoEh8Rj9rOgdY_4lbjeL butgg.bash</code><br><br><code>gdrive.bash --list all 1111</code><br><code>Can not find file ID</code> |
 
-| Command | <code>gdrive.bash --mkdir [dir name]</code> |
+| Command | <code>gdrive.bash --mkdir [dir name] [file ID]</code> |
 |---------|---|
-| Purpose | Create directory on Google Drive |
+| Purpose | Create directory on Google Drive<br>If you want to create directory to specific folder in Google Drive, add fileID of this folder at last. |
 | Result  | file ID of new directory  |
-| Example | <code>gdrive.bash --mkdir butgg</code><br><code>1XLWvin8C5lL0HVJNHbSvdkJBQhHTLYI0</code> |
+| Result Fail | Show "Can not find file ID"  |
+| Example | <code>gdrive.bash --mkdir butgg</code><br><code>1XLWvin8C5lL0HVJNHbSvdkJBQhHTLYI0</code><br><br><code>gdrive.bash --mkdir butgg 1XLWvin8C5lL0HVJNHbSvdkJBQhHTLYI0</code><br><code>1nsRiGRo8XiKO9J7QWZ-wZq0450oqWFmq</code><br><br><code>gdrive.bash --mkdir butgg 1111</code><br><code>Can not find file ID</code> |
 
 | Command | <code>gdrive.bash --delete [file ID]</code> |
 |---------|---|
